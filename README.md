@@ -20,8 +20,6 @@
 - 🤖 **AI Engineer** at Vstorm. I design, build and ship LLM agents, RAG pipelines and document-processing systems for enterprise clients.
 - 🔬 **Master's student in Trusted AI** at Wrocław University of Science and Technology. My research: steering language models through sparse autoencoder features.
 - 🎧 My roots are **signal processing, audio and deep learning**. I still like music and anything that turns a waveform into insight.
-- 🧪 I **measure before I decide**: evals, ablations and honest statistics over gut feeling.
-- 🔐 I build with **security and privacy by default**: PII masking, secret scrubbing, careful auth.
 - 🗣️ Polish (native) · English (C1) · French (A2) · German (A1)
 
 ---
